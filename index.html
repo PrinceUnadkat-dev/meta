@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetaMart - Your Ultimate Shopping Destination</title>
+    <link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>MetaMart</h1>
+            </div>
+            <div class="nav-menu">
+                <button class="nav-btn" onclick="showSection('home')">Home</button>
+                <button class="nav-btn" onclick="showSection('login')">Login</button>
+                <button class="nav-btn" onclick="showSection('signup')">Signup</button>
+                <button class="nav-btn admin-btn" onclick="showSection('admin')" style="display: none;">Admin Panel</button>
+                <button class="nav-btn logout-btn" onclick="logout()" style="display: none;">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section active">
+        <div class="container">
+            <div class="hero">
+                <h2>Find Your Next Favorite Thing</h2>
+                <p>Explore thousands of products from top brands. Unbeatable prices, fast delivery, and a seamless shopping experience await.</p>
+            </div>
+            
+            <div class="products-section">
+                <h3>Featured Products</h3>
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be loaded here by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Section -->
+    <section id="login" class="section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-card">
+                    <h2>Welcome Back</h2>
+                    <p>Sign in to your account to continue shopping</p>
+                    
+                    <form id="loginForm" class="form">
+                        <div class="form-group">
+                            <label for="loginEmail">Email</label>
+                            <input type="email" id="loginEmail" name="email" placeholder="e.g., admin@metamart.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="loginPassword">Password</label>
+                            <input type="password" id="loginPassword" name="password" placeholder="e.g., admin123" required>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Sign In</button>
+                    </form>
+                    
+                    <div class="form-footer">
+                        <p>Don't have an account? <a href="#" onclick="showSection('signup')">Sign up</a></p>
+                        <p class="admin-hint">Admin: admin@metamart.com / admin123</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signup Section -->
+    <section id="signup" class="section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-card">
+                    <h2>Create Account</h2>
+                    <p>Join MetaMart and start your shopping journey</p>
+                    
+                    <form id="signupForm" class="form">
+                        <div class="form-group">
+                            <label for="signupEmail">Email</label>
+                            <input type="email" id="signupEmail" name="email" placeholder="Enter your email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="signupPassword">Password</label>
+                            <input type="password" id="signupPassword" name="password" placeholder="Create a password" required>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Create Account</button>
+                    </form>
+                    
+                    <div class="form-footer">
+                        <p>Already have an account? <a href="#" onclick="showSection('login')">Sign in</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Panel Section -->
+    <section id="admin" class="section">
+        <div class="container">
+            <div class="admin-header">
+                <h2>Admin Dashboard</h2>
+                <p>Welcome Admin! Here's what's happening.</p>
+            </div>
+            
+            <div class="admin-content">
+                <div class="welcome-message">
+                    <h3>Welcome Admin!</h3>
+                </div>
+                
+                <div class="products-section">
+                    <h3>All Products</h3>
+                    <div class="products-grid" id="adminProductsGrid">
+                        <!-- Products will be loaded here by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+	</body>
+</html>
